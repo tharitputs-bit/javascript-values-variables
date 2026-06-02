@@ -2,12 +2,13 @@
 50 + 12; // Expression
 
 //Exercise #4: What is Expression Start coding here
-130 + 300;
-let zero = 1000 - 1000;
-20 * 120;
-1000 / 2;
-typeof true;
-let name = "John";
-3 > 5;
-10 == 100;
-200;
+130 + 300; //expression
+let zero = 1000 - 1000; //statement
+20 * 120; //expression
+1000 / 2; //expression
+typeof true; //expression
+let name = "John"; //statement
+3 > 5; //expression
+10 == 100; //expression
+200; //expression
+
